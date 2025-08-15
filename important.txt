@@ -1,0 +1,12 @@
+uvicorn main:app --reload          -> to start the sever 
+
+curd operations
+
+Create -> post  standard convention -> /posts ex-> @app.post("/posts")
+
+Read -> get standard convention -> /posts/:id ex-> @app.get("/posts/{id}")
+Read -> get standard convention -> /posts ex-> @app.get("/posts")
+
+Update -> put/patch convention -> /posts/:id ex-> @app.put("/posts/{id}")
+
+Delete -> delete convention -> /posts/:id ex-> @app.delete("/posts/{id}")
